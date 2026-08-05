@@ -4,6 +4,21 @@
 DevOps Engineer | AWS | Kubernetes | Docker | Terraform | Jenkins | Linux
 </h3>
 
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=DevOps+Engineer;AWS+%7C+Kubernetes+%7C+Docker;Terraform+%7C+Jenkins+%7C+Linux;CI%2FCD+Automation+Expert;Always+Learning+New+Technologies" />
+</p>
+
+---
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=anujkumar-9&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<h1 align="center">Hi 👋, I'm Anuj Kumar Yadav</h1>
+
+<h3 align="center">
+DevOps Engineer | AWS | Kubernetes | Docker | Terraform | Jenkins | Linux
+</h3>
+
 ---
 
 ## 🚀 About Me
@@ -147,7 +162,23 @@ DevOps Engineer | AWS | Kubernetes | Docker | Terraform | Jenkins | Linux
 </p>
 
 ---
+---
 
-# 💡 DevOps Philosophy
+# 🏆 GitHub Trophies
 
-> Automate Everything • Monitor Everything • Secure Everything
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=anujkumar-9&theme=tokyonight&row=1&column=6"/>
+
+</p>
+
+---
+---
+
+# ⚡ DevOps Philosophy
+
+> "Code. Build. Test. Deploy. Monitor. Repeat."
+
+# 📈 Contribution Graph
+
+[![Anuj's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=anujkumar-9&theme=tokyo-night)](https://github.com/anujkumar-9)
