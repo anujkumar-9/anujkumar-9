@@ -1,0 +1,137 @@
+# Galaxy Profile README Configuration
+
+# Customized for Anuj Kumar Yadav
+
+# Your GitHub username (required)
+username: anujkumar-9
+
+# Additional GitHub accounts to aggregate stats from (optional)
+additional_accounts: []
+
+# Organizations to track contributions to (optional)
+organizations: []
+
+# Profile information displayed in the galaxy header
+profile:
+  name: "Anuj Kumar Yadav"
+  tagline: "DevOps Engineer | AWS · Azure · Kubernetes · Docker · Terraform · CI/CD"
+  company: "DevOps Engineer"
+  location: "India"
+  bio: |
+    DevOps Engineer with 4+ years of experience in cloud infrastructure,
+    containerization, Kubernetes, CI/CD automation, and infrastructure as code.
+    Experienced in designing and managing AWS and Azure environments,
+    deploying applications using Docker and Kubernetes, and automating
+    infrastructure with Terraform and Ansible.
+
+    Hands-on experience with Jenkins, GitHub Actions, Git, Linux,
+    Prometheus, Grafana, Nginx, SonarQube, Nexus, Maven, and cloud-native
+    monitoring and deployment practices.
+
+    Focused on building reliable, scalable, automated, and production-ready
+    infrastructure and deployment pipelines.
+
+  philosophy: '"Automate everything that can be automated."'
+
+# Social links displayed at the bottom of the profile
+social:
+  email: "YOUR-EMAIL"
+  linkedin: "YOUR-LINKEDIN-HANDLE"
+  website: "YOUR-WEBSITE"
+
+# Galaxy arms represent your core focus areas
+
+# Available colors:
+# "synapse_cyan", "dendrite_violet", "axon_amber"
+
+galaxy_arms:
+
+  - name: "Cloud & Infrastructure"
+    color: "synapse_cyan"
+    items:
+      - "AWS"
+      - "Azure"
+      - "Terraform"
+      - "Linux"
+      - "Ansible"
+
+  - name: "Containers & CI/CD"
+    color: "dendrite_violet"
+    items:
+      - "Kubernetes"
+      - "Docker"
+      - "Jenkins"
+      - "GitHub Actions"
+      - "Helm"
+
+  - name: "Monitoring & DevOps"
+    color: "axon_amber"
+    items:
+      - "Prometheus"
+      - "Grafana"
+      - "Git"
+      - "Nginx"
+      - "SonarQube"
+
+# Featured projects shown as constellation stars
+
+projects:
+
+  - repo: "anujkumar-9/Java-Fintech-Kubernetes"
+    arm: 1
+    description: "Containerized Java fintech application deployed on Kubernetes with PostgreSQL, Kubernetes manifests, and production-style monitoring."
+
+  - repo: "anujkumar-9/electronix"
+    arm: 1
+    description: "3-tier e-commerce application with Docker-based deployment and automated CI/CD using Jenkins."
+
+  - repo: "anujkumar-9/terraform-resiliency-project"
+    arm: 0
+    description: "AWS resilient infrastructure using Terraform with VPC, EC2, load balancing, and database components."
+
+  - repo: "anujkumar-9/gcp-3tier"
+    arm: 0
+    description: "Three-tier Google Cloud infrastructure provisioned using Terraform with networking, compute, and application components."
+
+# Theme color overrides
+theme:
+  void: "#080c14"
+  nebula: "#0d1520"
+  star_dust: "#1a2b3c"
+  synapse_cyan: "#38BDF8"
+  dendrite_violet: "#c4b5fd"
+  axon_amber: "#22D3A5"
+  text_bright: "#f0f6fc"
+  text_dim: "#94a3b8"
+  text_faint: "#4b6478"
+
+# Stats configuration
+stats:
+  metrics:
+    - "commits"
+    - "repos"
+    - "stars"
+    - "prs"
+
+# Language display settings
+languages:
+  exclude:
+    - "HTML"
+    - "CSS"
+    - "Makefile"
+    - "C"
+    - "C++"
+    - "Cython"
+    - "PowerShell"
+  max_display: 12
+
+# Manual languages
+manual:
+  Python: 10000
+  JavaScript: 10000
+  Bash: 15000
+  YAML: 15000
+  Terraform: 12000
+  Groovy: 10000
+  Java: 10000
+  Dockerfile: 10000
