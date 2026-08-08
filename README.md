@@ -1,195 +1,250 @@
-<h1 align="center">Hi 👋, I'm Anuj Kumar Yadav</h1>
-
-<h3 align="center">
-DevOps Engineer | AWS | Kubernetes | Docker | Terraform | Jenkins | Linux
-</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=DevOps+Engineer;AWS+%7C+Kubernetes+%7C+Docker;Terraform+%7C+Jenkins+%7C+Linux;CI%2FCD+Automation;Infrastructure+as+Code;Always+Learning+New+Technologies" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=anujkumar-9&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-</p>
-
----
-
-# 👨‍💻 About Me
-
-I'm a **DevOps Engineer** with **4+ years of experience** in designing, automating, and managing cloud infrastructure and CI/CD pipelines.
-
-### 🚀 Expertise
-
-- ☁️ AWS & Google Cloud Platform
-- ☸️ Kubernetes Administration
-- 🐳 Docker & Containerization
-- ⚙️ Jenkins & GitHub Actions
-- 🏗️ Terraform (Infrastructure as Code)
-- 📊 Prometheus & Grafana Monitoring
-- 🐧 Linux Administration
-- 📦 Maven & Nginx
-- 🗄️ PostgreSQL & MongoDB
-
----
-
-# 🛠 Tech Stack
+## 🧰 Stack
 
 ### ☁️ Cloud
+AWS · Azure · Google Cloud Platform (GCP)
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws,gcp" />
-</p>
+### ⚙️ DevOps & Infrastructure
+Terraform · Ansible · Linux · Git · GitHub
 
-### 🚀 DevOps
+### 🐳 Containers & Orchestration
+Docker · Kubernetes · Helm
 
-<p>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,jenkins,ansible" />
-</p>
+### 🔄 CI/CD
+Jenkins · GitHub Actions · Maven
 
-### 💻 Programming
+### 📊 Monitoring & Observability
+Prometheus · Grafana
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,bash,js" />
-</p>
+### 🌐 Web & DevOps Tools
+Nginx · SonarQube · Nexus
 
-### 🗄 Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" />
-</p>
-
-### 🛠 Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,linux,maven,nginx,vscode" />
-</p>
+### 🗄️ Databases
+MySQL · PostgreSQL · MongoDB
 
 ---
 
-# 🚀 Featured Projects
+## 🎯 Focus
 
-## 🏦 Banking Application on Kubernetes
+DevOps Engineer with 4+ years of experience designing, automating,
+and operating cloud infrastructure and application delivery platforms.
 
-- Spring Boot
-- React
-- PostgreSQL
-- Docker
-- Kubernetes
-- NGINX Ingress
-- Prometheus
-- Grafana
+My primary focus is on AWS, Azure, Kubernetes, Docker, Terraform,
+CI/CD automation, Linux administration, and monitoring.
 
----
+I work across the complete application delivery lifecycle — from
+infrastructure provisioning and server configuration to containerized
+application deployment, CI/CD pipelines, Kubernetes orchestration,
+and production monitoring.
 
-## ☸ Self Managed Kubernetes Cluster
-
-- kubeadm
-- containerd
-- Calico CNI
-- NGINX Ingress Controller
-- Prometheus Stack
-- Grafana
+Currently focused on building production-style cloud and Kubernetes
+environments, automating infrastructure with Terraform and Ansible,
+and implementing reliable CI/CD pipelines using Jenkins and GitHub Actions.
 
 ---
 
-## ⚡ Electronix 3-Tier Deployment
+## 📁 Case Studies
 
-- AWS
-- Jenkins
-- Docker
-- Terraform
-- Nginx
+Each project below represents hands-on infrastructure and DevOps work,
+covering cloud infrastructure, automation, containerization,
+CI/CD, Kubernetes, and monitoring.
 
----
+### 🏦 Java Fintech — Kubernetes Deployment
 
-## ☁️ GCP Multi-Cloud Infrastructure
+Containerized Java fintech application deployed on Kubernetes.
 
-- Terraform
-- VPC
-- Compute Engine
-- Firewall Rules
-- IAM
+**Problem** — Needed a production-style environment for deploying a
+multi-component financial application with reliable application,
+database, networking, and monitoring layers.
 
----
+**Approach** — Containerized frontend and backend services using Docker,
+deployed workloads on Kubernetes, configured PostgreSQL, Services,
+Deployments, ConfigMaps, Secrets, and application networking.
 
-## 🌍 Static Website Hosting on GCP
+**Kubernetes** — Deployments, Services, ConfigMaps, Secrets,
+Namespaces, NodePort, scheduling, rollouts, and troubleshooting.
 
-- Terraform
-- Google Cloud
-- Nginx
-- Compute Engine
+**Monitoring** — Prometheus + Grafana with Kubernetes metrics and
+application monitoring.
 
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=anujkumar-9&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anujkumar-9&layout=compact&theme=tokyonight"/>
-
-</p>
+`Kubernetes` `Docker` `PostgreSQL` `Prometheus` `Grafana`
 
 ---
 
-# 🔥 GitHub Streak
+### ⚡ Electronix
 
-<p align="center">
+3-tier e-commerce application with automated DevOps deployment.
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=anujkumar-9&theme=tokyonight"/>
+**Problem** — Needed a reliable and repeatable way to build, package,
+and deploy a full-stack application while maintaining consistent
+environments.
 
-</p>
+**Approach** — Containerized application components using Docker,
+configured CI/CD automation with Jenkins, and implemented deployment
+workflows for the application.
 
----
+**Infrastructure** — Cloud-based infrastructure, Linux servers,
+networking, application deployment, and reverse-proxy configuration.
 
-# 🏆 GitHub Trophies
+**Automation** — Jenkins pipelines with Git-based source control,
+build automation, testing, and deployment.
 
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=anujkumar-9&theme=tokyonight&row=1&column=6"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anujkumar-9&theme=tokyo-night"/>
-
-</p>
+`AWS` `Docker` `Jenkins` `Git` `Nginx`
 
 ---
 
-# ⚡ Core Skills
+### 🏗️ AWS 2-Tier Infrastructure
 
-| Category | Skills |
-|-----------|--------|
-| Cloud | AWS, GCP |
-| Containers | Docker, Kubernetes |
-| CI/CD | Jenkins, GitHub Actions |
-| IaC | Terraform |
-| Monitoring | Prometheus, Grafana |
-| Version Control | Git, GitHub |
-| Operating System | Linux |
-| Build Tool | Maven |
-| Web Server | Nginx |
-| Databases | PostgreSQL, MongoDB |
+Infrastructure-as-Code deployment on AWS using Terraform.
 
----
+**Problem** — Needed repeatable and maintainable infrastructure instead
+of manually creating cloud resources.
 
-# ⚡ DevOps Philosophy
+**Approach** — Designed VPC-based architecture with public and private
+subnets, EC2 application infrastructure, load balancing, and database
+components.
 
-> **"Code. Build. Test. Deploy. Monitor. Repeat."**
+**Automation** — Terraform modules used to provision and manage the
+infrastructure consistently.
+
+**Architecture** — Public application layer with private database
+infrastructure and controlled network communication.
+
+`AWS` `Terraform` `VPC` `EC2` `ALB` `RDS`
 
 ---
 
-<h3 align="center">
+### ☁️ GCP 3-Tier Infrastructure
 
-⭐ Thanks for visiting my profile ⭐
+Three-tier cloud infrastructure provisioned using Terraform.
 
-</h3>
+**Problem** — Needed a structured cloud architecture with separated
+frontend, backend, and database layers.
 
-[![Anuj's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=anujkumar-9&theme=tokyo-night)](https://github.com/anujkumar-9)
+**Approach** — Designed custom VPC networking, public and private
+subnets, firewall rules, and compute infrastructure using Terraform.
+
+**Infrastructure as Code** — Terraform variables, providers,
+networking, compute resources, firewall configuration, and outputs.
+
+**Architecture** — Frontend → Backend → Database with controlled
+network communication between application tiers.
+
+`GCP` `Terraform` `VPC` `Compute Engine` `Firewall`
+
+---
+
+### 🔧 Kubernetes Monitoring Stack
+
+Production-style Kubernetes monitoring and observability setup.
+
+**Problem** — Kubernetes workloads require centralized visibility into
+nodes, pods, deployments, resource utilization, and application health.
+
+**Approach** — Deployed the Prometheus and Grafana monitoring stack
+using Helm and configured Kubernetes metrics collection.
+
+**Observability** — Prometheus for metrics collection and Grafana for
+visualization and dashboards.
+
+**Operations** — Helm upgrades, PrometheusRule configuration,
+pod troubleshooting, scheduling analysis, and monitoring validation.
+
+`Kubernetes` `Helm` `Prometheus` `Grafana`
+
+---
+
+### 🚀 CI/CD Automation with Jenkins
+
+Automated application build and deployment pipelines.
+
+**Problem** — Manual application builds and deployments are slow,
+error-prone, and difficult to reproduce.
+
+**Approach** — Created Jenkins pipelines integrating Git repositories,
+Maven builds, Docker images, testing, and deployment stages.
+
+**Pipeline**
+
+`Git → Jenkins → Build → Test → Docker → Deploy`
+
+**Practices** — Declarative pipelines, Jenkins agents, credentials
+management, automated builds, deployment automation, and troubleshooting.
+
+`Jenkins` `Git` `Maven` `Docker`
+
+---
+
+### 🐳 Dockerized Application Platform
+
+Containerized multi-service applications for consistent deployment.
+
+**Problem** — Application behavior can differ between development,
+testing, and production environments.
+
+**Approach** — Created Dockerfiles and Docker Compose configurations
+for frontend, backend, and database services.
+
+**Workflow**
+
+`Source Code → Docker Build → Image → Container → Application`
+
+**Operations** — Image management, container health checks,
+environment variables, networking, volumes, and troubleshooting.
+
+`Docker` `Docker Compose` `Docker Hub` `Linux`
+
+---
+
+### 🌐 DevOps Infrastructure & Linux Administration
+
+Hands-on Linux administration and production troubleshooting.
+
+Worked with Ubuntu-based cloud servers for:
+
+- Server provisioning
+- SSH configuration
+- User and permission management
+- Package management
+- System services
+- Nginx configuration
+- Log analysis
+- Disk and memory troubleshooting
+- Network troubleshooting
+- Process management
+- Security configuration
+
+`Linux` `Ubuntu` `SSH` `Nginx` `Networking`
+
+---
+
+## 🛠️ DevOps Workflow
+
+```text
+Developer
+    │
+    ▼
+Git / GitHub
+    │
+    ▼
+Jenkins / GitHub Actions
+    │
+    ├── Build
+    ├── Test
+    ├── SonarQube
+    └── Docker Build
+            │
+            ▼
+       Docker Registry
+            │
+            ▼
+       Kubernetes
+            │
+            ├── Application
+            ├── Services
+            └── Database
+            │
+            ▼
+   Prometheus + Grafana
+            │
+            ▼
+       Monitoring
