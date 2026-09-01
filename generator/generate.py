@@ -1,2 +1,0 @@
-# Generator Script
-# Default placeholder
