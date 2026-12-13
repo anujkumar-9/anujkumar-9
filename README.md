@@ -61,22 +61,21 @@ and improving system reliability.
 ## 🌐 03 — DevOps Engineering Architecture
 
 ```mermaid
-flowchart TD
-    A[Developer] --> B[GitHub]
-    B --> C[Jenkins / GitHub Actions]
-    C --> D[Build and Test]
-    D --> E[Security Scanning]
-    E --> F[Docker Image]
-    F --> G[Container Registry]
-    G --> H[Kubernetes]
-    I[Terraform] --> J[AWS Cloud Infrastructure]
+graph TD
+    A["Developer"] --> B["GitHub"]
+    B --> C["Jenkins or GitHub Actions"]
+    C --> D["Build and Test"]
+    D --> E["Security Scanning"]
+    E --> F["Docker Image"]
+    F --> G["Container Registry"]
+    G --> H["Kubernetes"]
+    I["Terraform"] --> J["AWS Infrastructure"]
     J --> H
-    H --> K[Prometheus]
-    K --> L[Grafana]
-    L --> M[Alerts and Troubleshooting]
+    H --> K["Prometheus"]
+    K --> L["Grafana"]
+    K --> M["Alertmanager"]
 ```
 
----
 
 ## 🚀 04 — Featured Engineering Projects
 
