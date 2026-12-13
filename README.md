@@ -56,7 +56,8 @@ and improving system reliability.
 
 </div>
 
----
+--
+
 
 ## 🌐 03 — DevOps Engineering Architecture
 
@@ -114,6 +115,44 @@ graph TD
 <img width="75%" src="https://streak-stats.demolab.com?user=anujkumar-9&theme=tokyonight&hide_border=true"/>
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anujkumar-9&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
+---
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anujkumar-9/anujkumar-9/snake-output/github-snake-dark.svg"/>
+  <img width="100%" alt="Contribution Snake" src="https://raw.githubusercontent.com/anujkumar-9/anujkumar-9/snake-output/github-snake.svg"/>
+</picture>
+
+</div>
+
+---
+
+## 🌐 3D Contribution Architecture
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/anujkumar-9/anujkumar-9/3d-output/profile-night-rainbow.svg" alt="3D Contribution Graph"/>
+
+</div>
+
+---
+
+## 👾 Pac-Man Contribution Animation
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anujkumar-9/anujkumar-9/pacman-output/pacman-contribution-graph-dark.svg"/>
+  <img width="100%" alt="Pac-Man Animation" src="https://raw.githubusercontent.com/anujkumar-9/anujkumar-9/pacman-output/pacman-contribution-graph.svg"/>
+</picture>
 
 </div>
 
